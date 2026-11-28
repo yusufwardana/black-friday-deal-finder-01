@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealRadar — Black Friday 2026</title>
+<meta name="description" content="DealRadar: 22 real Black Friday 2026 deals, every price checked 28 Nov 2026 at its store, with an honest verdict on each one.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">◎</span>
+      <span class="brand-name">DealRadar</span>
+      <span class="brand-tag">Black Friday 2026</span>
+    </div>
+    <p class="masthead-sub">Real deals, checked today — not list prices dressed up as bargains.</p>
+    <dl class="totals" id="totals">
+      <div><dt>Deals checked</dt><dd id="total-deals">–</dd></div>
+      <div><dt>Total savings</dt><dd id="total-savings">–</dd></div>
+      <div><dt>New all-time lows</dt><dd id="total-lows">–</dd></div>
+      <div><dt>Stores</dt><dd id="total-stores">–</dd></div>
+    </dl>
+  </div>
+</header>
+
+<nav class="controls" aria-label="Find deals">
+  <div class="controls-inner">
+    <label class="search-box">
+      <span class="visually-hidden">Search deals</span>
+      <input id="search" type="search" placeholder="Search a product — try “Sony” or “vacuum”" autocomplete="off">
+    </label>
+    <div class="chips" id="category-chips" role="group" aria-label="Category"></div>
+    <div class="selects">
+      <label>Store
+        <select id="store-filter">
+          <option value="all">All stores</option>
+          <option value="Best Buy">Best Buy</option>
+          <option value="Walmart">Walmart</option>
+          <option value="Amazon">Amazon</option>
+        </select>
+      </label>
+      <label>Min. discount
+        <select id="discount-filter">
+          <option value="0">Any discount</option>
+          <option value="20">20% or more</option>
+          <option value="30">30% or more</option>
+          <option value="40">40% or more</option>
+          <option value="50">50% or more</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort-order">
+          <option value="discount">Biggest discount %</option>
+          <option value="saving">Biggest saving $</option>
+          <option value="price-asc">Lowest price</option>
+          <option value="price-desc">Highest price</option>
+        </select>
+      </label>
+    </div>
+  </div>
+</nav>
+
+<main id="view" class="view"></main>
+
+<section class="method" aria-label="How we check">
+  <div class="method-inner">
+    <h2>How we check a deal</h2>
+    <p>Every price on this page was read from the store’s own product page — or from a deals source that names the store — on <strong>28 Nov 2026</strong>. Nothing here is a guess, and the store’s checkout price is always final: prices move fast on Black Friday, so open the store link to confirm before you buy.</p>
+    <ul class="signal-key">
+      <li><span class="badge badge-new-low">NEW LOW</span> A source reports the lowest price ever for this product.</li>
+      <li><span class="badge badge-strong">STRONG</span> 30% or more off, or $150+ saved.</li>
+      <li><span class="badge badge-solid">SOLID</span> A real cut, but modest: 15–29% off or $50–$149 saved.</li>
+      <li><span class="badge badge-inflated">INFLATED LIST</span> The claimed saving is measured against a list price nobody pays — we say so, and show the evidence.</li>
+    </ul>
+    <p class="method-note">Sources: Best Buy and Walmart product pages, the Amazon product page for the AirPods Pro 3, MacRumors, CNN Underscored, PC Guide, The Shortcut and TechCity. All prices in US dollars.</p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <p>DealRadar is an independent deal finder. It is not affiliated with Best Buy, Walmart, Amazon, Sony, LG, Samsung, Dyson or any brand shown here.</p>
+    <p>Prices checked 28 Nov 2026.</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="views.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
